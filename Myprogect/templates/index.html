@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Emotion AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FACE EMOTION AI</h1>
+        <p>Інтелектуальна система аналізу міміки та мовлення</p>
+    </header>
+
+    <main>
+
+        <section class="camera-section">
+            <h2>Відеокамера</h2>
+
+            <div class="camera-box">
+                <video id="camera" autoplay playsinline muted></video>
+                <canvas id="overlay"></canvas>
+
+                <div id="camera-message">
+                    Камера ще не запущена
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="startButton">Запустити камеру</button>
+                <button id="stopButton">Зупинити камеру</button>
+            </div>
+        </section>
+
+        <section class="analysis-section">
+
+            <div class="info-card">
+                <h3>Емоція</h3>
+                <p id="emotion">Очікування...</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Мовлення</h3>
+                <p id="speech">Не визначено</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Обличчя</h3>
+                <p id="face">Не знайдено</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        FACE EMOTION AI | 2026
+    </footer>
+
+    <script type="module" src="/static/script.js"></script>
+
+</body>
+</html>
